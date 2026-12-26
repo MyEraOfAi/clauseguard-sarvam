@@ -1,0 +1,53 @@
+{
+  "reportId": "audit_vizag_bhogapuram_200",
+  "documentId": "doc_vizag_bhogapuram_200",
+  "callId": "call_vizag_bhogapuram_01",
+  "overallRiskScore": 84,
+  "riskVerdict": "CRITICAL",
+  "summaryEn": "CRITICAL RISK (84/100): 3 major spoken broker promises directly contradict the signed Agreement of Sale for Plot #47 (Bhogapuram). You lose 32 sq yds to road deductions (168 sq yds net vs 200 promised), face an undisclosed ₹2,50,000 mandatory development fee, and risk a 15% non-refundable forfeiture even on loan rejection.",
+  "summaryTe": "తీవ్రమైన హెచ్చరిక (84/100): భోగాపురం ప్లాట్ నం. 47 ఒప్పంద పత్రంలో బ్రోకర్ ఫోన్‌లో చేసిన 3 ప్రధాన హామీలకు విరుద్ధమైన నిబంధనలు ఉన్నాయి. 200 గజాలకు బదులుగా నికర విస్తీర్ణం 168 గజాలే ఉంది, ₹2,50,000 అదనపు డెవలప్‌మెంట్ ఫీజు ఉంది మరియు లోన్ రిజెక్ట్ అయినా 15% పెనాల్టీ కోత విధిస్తారు.",
+  "certificateHash": "0x9f4e8b2c71a04d6e3f81c92a5b4e10d7f3a2c8e1b6d409a7c5e2f1a8d3b4c6e9",
+  "timestamp": "2026-12-24T16:15:00.000Z",
+  "claims": [
+    {
+      "id": "claim_01",
+      "claim": "Broker promised: \"Full 200 sq yds net usable area with zero deduction — one inch kuda thaggadu.\"",
+      "pdfClause": "Clause 1.2 (Schedule A): Gross 200 Sq. Yards includes 16% deduction (32 Sq. Yards) for internal road widening; Net Usable / Carpet Plot Area is 168 Sq. Yards.",
+      "page": 1,
+      "type": "contradiction",
+      "prismConfidence": 0.96,
+      "explanationEn": "You are paying ₹24,000/sq yd for 200 sq yds, but actual usable plot area is only 168 sq yds — an effective value loss of ₹7,68,000.",
+      "explanationTe": "మీరు 200 గజాలకు డబ్బులు చెల్లిస్తున్నా, రోడ్డు కోత తర్వాత మీకు దక్కే నికర స్థలం 168 గజాలు మాత్రమే. దీనివల్ల ₹7,68,000 విలువ నష్టం జరుగుతుంది."
+    },
+    {
+      "id": "claim_02",
+      "claim": "Broker promised: \"All-inclusive package — okka rupayi kuda extra development fee ledu.\"",
+      "pdfClause": "Clause 4.5 (Schedule B): Mandatory non-negotiable Infrastructure, Underground Cabling & Club Development Fee of ₹2,50,000 payable prior to registration.",
+      "page": 2,
+      "type": "omission",
+      "prismConfidence": 0.94,
+      "explanationEn": "Broker omitted a mandatory ₹2,50,000 development fee hidden in Clause 4.5, which also carries an 18% p.a. penal interest clause if delayed.",
+      "explanationTe": "బ్రోకర్ చెప్పని ₹2,50,000 అదనపు డెవలప్‌మెంట్ ఫీజు క్లాజ్ 4.5 లో ఉంది. ఆలస్యం చేస్తే సంవత్సరానికి 18% వడ్డీ కూడా పడుతుంది."
+    },
+    {
+      "id": "claim_03",
+      "claim": "Broker promised: \"100% refundable if bank loan is rejected — no penalty at all.\"",
+      "pdfClause": "Clause 9.1: 15% of Total Sale Consideration shall be forfeited as strictly non-refundable liquidated damages under any circumstance, including bank loan rejection.",
+      "page": 3,
+      "type": "contradiction",
+      "prismConfidence": 0.98,
+      "explanationEn": "Direct contradiction: If your bank loan is rejected, the builder can legally forfeit ~₹8,29,500 (15% of total consideration) instead of refunding 100%.",
+      "explanationTe": "పూర్తిగా విరుద్ధమైన అంశం: బ్యాంక్ లోన్ రిజెక్ట్ అయినా సరే, బిల్డర్ మొత్తం ధరలో 15% (సుమారు ₹8,29,500) వెనక్కి ఇవ్వకుండా కోత విధించగలరు."
+    },
+    {
+      "id": "claim_04",
+      "claim": "Broker stated: \"Pure VMRDA approved layout (LP No. 42/2025) and AP RERA registered.\"",
+      "pdfClause": "Header & Recitals: VMRDA LP No. 42/2025/VSP and AP RERA Reg. No. P03280041920.",
+      "page": 1,
+      "type": "compliant",
+      "prismConfidence": 0.95,
+      "explanationEn": "Verified: The VMRDA LP number and AP RERA registration number mentioned on the call match Page 1 of the Agreement of Sale.",
+      "explanationTe": "సరిపోయింది: ఫోన్‌లో చెప్పిన VMRDA LP నంబర్ మరియు AP RERA రిజిస్ట్రేషన్ నంబర్ ఒప్పంద పత్రంలోని 1వ పేజీలో సరిగ్గా ఉన్నాయి."
+    }
+  ]
+}

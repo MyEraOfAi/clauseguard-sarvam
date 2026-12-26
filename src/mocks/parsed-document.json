@@ -1,0 +1,75 @@
+{
+  "documentId": "doc_vizag_bhogapuram_200",
+  "fileName": "Agreement_of_Sale_Plot47_Bhogapuram.pdf",
+  "projectTitle": "BayBreeze Coastal Enclave — Phase II (Corner Plot #47)",
+  "location": "Bhogapuram, Visakhapatnam District, Andhra Pradesh",
+  "totalPages": 3,
+  "parsedAt": "2026-12-24T16:10:00.000Z",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "markdown": "# AGREEMENT OF SALE (RESIDENTIAL OPEN PLOT)\n\n**Vendor:** Coastal Horizon Developers Pvt. Ltd.  \n**Project:** BayBreeze Coastal Enclave — Phase II, Bhogapuram (Near Greenfield International Airport Corridor)  \n**Plot No.:** 47 (East-North Corner Plot)  \n**Approvals:** VMRDA LP No. 42/2025/VSP | AP RERA Reg. No. P03280041920\n\n## Clause 1.2 — Schedule of Area & Common Deduction\nThe Purchaser agrees to acquire Plot No. 47 admeasuring **200 Sq. Yards Gross Super Built-up Layout Area**, inclusive of proportionate 16% deduction toward 40-ft internal road widening, transformer bay, and common open space. The **Net Usable / Carpet Plot Area** demarcated on ground shall be **168 Sq. Yards**.",
+      "tables": [
+        {
+          "title": "Schedule A — Plot Area Breakdown",
+          "headers": ["Metric", "Measurement", "Remarks"],
+          "rows": [
+            ["Gross Layout Area", "200 Sq. Yards", "Used for base rate calculation"],
+            ["Common Road & Utility Deduction (16%)", "32 Sq. Yards", "Non-exclusive setback & internal road"],
+            ["Net Demarcated Plot Area", "168 Sq. Yards", "Actual fenced boundary on site"]
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "markdown": "## Clause 4.5 — Consideration & Mandatory Development Charges\nThe Base Sale Consideration is fixed at ₹24,000 per Sq. Yard on Gross Area (₹48,00,000). **In addition to the Base Consideration**, the Purchaser shall mandatorily remit a non-negotiable **Infrastructure, Underground Cabling & Club Development Fee of ₹2,50,000 (Rupees Two Lakhs Fifty Thousand Only)** prior to execution of the Registered Sale Deed. Failure to remit this fee within 15 days of intimation shall attract 18% p.a. penal interest.",
+      "tables": [
+        {
+          "title": "Schedule B — Payment & Fee Schedule",
+          "headers": ["Component", "Amount (INR)", "Included in Base Quote?"],
+          "rows": [
+            ["Base Plot Consideration (200 sq yds @ ₹24,000)", "₹48,00,000", "Yes"],
+            ["Infrastructure & Club Development Fee", "₹2,50,000", "No (Mandatory Extra)"],
+            ["Corner Facing Premium (10%)", "₹4,80,000", "Yes (Already factored)"],
+            ["Total Effective Payable (excl. Stamp Duty)", "₹55,30,000", "—"]
+          ]
+        }
+      ]
+    },
+    {
+      "pageNumber": 3,
+      "markdown": "## Clause 9.1 — Cancellation & Forfeiture\nIn the event the Purchaser cancels, withdraws, or defaults on any installment milestone after signing this Agreement, **15% of the Total Sale Consideration** shall be forfeited by the Vendor as liquidated damages and administrative penalty, and the remaining balance (if any) shall be refunded without interest within 90 working days. This 15% deduction is **strictly non-refundable** under any circumstance, including bank loan rejection.",
+      "tables": []
+    }
+  ],
+  "extractedTrapClauses": [
+    {
+      "id": "trap_area_1",
+      "page": 1,
+      "clauseNumber": "1.2",
+      "title": "Net Usable Area Reduced to 168 Sq. Yards",
+      "rawText": "Gross 200 Sq. Yards inclusive of 16% deduction; Net Usable / Carpet Plot Area demarcated on ground shall be 168 Sq. Yards.",
+      "severity": "high",
+      "category": "area_mismatch"
+    },
+    {
+      "id": "trap_fee_2",
+      "page": 2,
+      "clauseNumber": "4.5",
+      "title": "Hidden ₹2,50,000 Infrastructure & Club Dev Fee",
+      "rawText": "Purchaser shall mandatorily remit a non-negotiable Infrastructure, Underground Cabling & Club Development Fee of ₹2,50,000 prior to registration.",
+      "severity": "high",
+      "category": "hidden_fee"
+    },
+    {
+      "id": "trap_cancel_3",
+      "page": 3,
+      "clauseNumber": "9.1",
+      "title": "15% Non-Refundable Cancellation Penalty",
+      "rawText": "15% of the Total Sale Consideration shall be forfeited by the Vendor as liquidated damages... strictly non-refundable under any circumstance.",
+      "severity": "high",
+      "category": "cancellation_penalty"
+    }
+  ]
+}

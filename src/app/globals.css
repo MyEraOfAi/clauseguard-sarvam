@@ -1,0 +1,143 @@
+@import "tailwindcss";
+@source "../../src";
+
+:root,
+[data-theme="dark"] {
+  --bg-canvas: #0a0a0c;
+  --bg-surface-1: #111114;
+  --bg-surface-2: #17171b;
+  --bg-surface-hover: #1e1e24;
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --text-primary: #f4f4f6;
+  --text-secondary: #a0a0ab;
+  --text-muted: #6e6e7a;
+  --accent-safe: #10b981;
+  --accent-safe-tint: rgba(16, 185, 129, 0.1);
+  --accent-trap: #e5484d;
+  --accent-trap-tint: rgba(229, 72, 77, 0.1);
+  --accent-warn: #d97706;
+  --accent-warn-tint: rgba(217, 119, 6, 0.12);
+  --accent-seal: #c89b3c;
+  --shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+[data-theme="light"] {
+  --bg-canvas: #fafaf8;
+  --bg-surface-1: #ffffff;
+  --bg-surface-2: #f3f2ee;
+  --bg-surface-hover: #eae8e1;
+  --border-subtle: rgba(20, 20, 24, 0.08);
+  --border-strong: rgba(20, 20, 24, 0.16);
+  --text-primary: #121215;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+  --accent-safe: #059669;
+  --accent-safe-tint: rgba(16, 185, 129, 0.1);
+  --accent-trap: #dc2626;
+  --accent-trap-tint: rgba(229, 72, 77, 0.08);
+  --accent-warn: #b45309;
+  --accent-warn-tint: rgba(217, 119, 6, 0.1);
+  --accent-seal: #a17822;
+  --shadow-subtle: 0 1px 2px rgba(18, 18, 21, 0.06);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    overflow-x: clip;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-serif-display {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+}
+
+.font-telugu {
+  font-family: var(--font-telugu), var(--font-sans), sans-serif;
+  line-height: 1.7;
+}
+.font-devanagari {
+  font-family: var(--font-devanagari), var(--font-sans), sans-serif;
+  line-height: 1.7;
+}
+.font-tamil {
+  font-family: var(--font-tamil), var(--font-sans), sans-serif;
+  line-height: 1.7;
+}
+.font-kannada {
+  font-family: var(--font-kannada), var(--font-sans), sans-serif;
+  line-height: 1.7;
+}
+.font-malayalam {
+  font-family: var(--font-malayalam), var(--font-sans), sans-serif;
+  line-height: 1.7;
+}
+.font-bengali {
+  font-family: var(--font-bengali), var(--font-sans), sans-serif;
+  line-height: 1.7;
+}
+.font-gujarati {
+  font-family: var(--font-gujarati), var(--font-sans), sans-serif;
+  line-height: 1.7;
+}
+.font-gurmukhi {
+  font-family: var(--font-gurmukhi), var(--font-sans), sans-serif;
+  line-height: 1.7;
+}
+.font-oriya {
+  font-family: var(--font-oriya), var(--font-sans), sans-serif;
+  line-height: 1.7;
+}
+.font-urdu {
+  font-family: var(--font-urdu), var(--font-sans), sans-serif;
+  line-height: 1.85;
+}
+
+/* Crisp custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #121215 !important;
+  }
+  body * {
+    visibility: hidden;
+  }
+  #certificate-print-area,
+  #certificate-print-area * {
+    visibility: visible;
+  }
+  #certificate-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #ffffff !important;
+    color: #121215 !important;
+    padding: 28px;
+  }
+}

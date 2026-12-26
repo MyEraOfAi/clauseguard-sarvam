@@ -1,0 +1,90 @@
+{
+  "callId": "call_vizag_bhogapuram_01",
+  "audioFileName": "broker_call_bhogapuram_plot47.wav",
+  "durationSeconds": 112,
+  "detectedLanguages": ["te-IN", "en-IN"],
+  "transcribedAt": "2026-12-24T16:12:00.000Z",
+  "segments": [
+    {
+      "id": "seg_01",
+      "speaker": "broker",
+      "speakerLabel": "Broker (Ramesh - Coastal Horizon)",
+      "timestamp": "00:05",
+      "startSeconds": 5,
+      "endSeconds": 18,
+      "text": "Sir namaskaram! Bhogapuram airport corridor lo Plot 47 corner plot gurinchi matladutunnanu. Pure VMRDA approved layout sir, LP number 42/2025 undi, RERA kuda complete ga registered.",
+      "language": "tenglish",
+      "highlight": true,
+      "highlightReason": "Claims VMRDA LP 42/2025 & RERA registration"
+    },
+    {
+      "id": "seg_02",
+      "speaker": "buyer",
+      "speakerLabel": "Buyer (Kiran)",
+      "timestamp": "00:19",
+      "startSeconds": 19,
+      "endSeconds": 28,
+      "text": "Okay Ramesh garu, plot exact measurement entha ostundi ground meeda? Road widening edaina cut avtunda?",
+      "language": "tenglish",
+      "highlight": false
+    },
+    {
+      "id": "seg_03",
+      "speaker": "broker",
+      "speakerLabel": "Broker (Ramesh - Coastal Horizon)",
+      "timestamp": "00:29",
+      "startSeconds": 29,
+      "endSeconds": 45,
+      "text": "Ledu sir, zero deduction! Full 200 square yards net usable area meeke ostundi, corner plot kabatti clear ga fencing vesi handover chestamu. One inch kuda thaggadu.",
+      "language": "tenglish",
+      "highlight": true,
+      "highlightReason": "Promises full 200 sq yds net usable area with zero deduction"
+    },
+    {
+      "id": "seg_04",
+      "speaker": "buyer",
+      "speakerLabel": "Buyer (Kiran)",
+      "timestamp": "00:46",
+      "startSeconds": 46,
+      "endSeconds": 56,
+      "text": "Price lo hidden charges emaina untaya? Like development fee, club house charges ala extra kattala?",
+      "language": "tenglish",
+      "highlight": false
+    },
+    {
+      "id": "seg_05",
+      "speaker": "broker",
+      "speakerLabel": "Broker (Ramesh - Coastal Horizon)",
+      "timestamp": "00:57",
+      "startSeconds": 57,
+      "endSeconds": 75,
+      "text": "Ayyo ledu sir, all-inclusive package idi! Base price thappa okka rupayi kuda extra development fee ledu. Registration charges thappa vere hidden fees zero.",
+      "language": "tenglish",
+      "highlight": true,
+      "highlightReason": "Promises zero extra development fees (all-inclusive)"
+    },
+    {
+      "id": "seg_06",
+      "speaker": "buyer",
+      "speakerLabel": "Buyer (Kiran)",
+      "timestamp": "01:16",
+      "startSeconds": 76,
+      "endSeconds": 87,
+      "text": "In case naaku bank loan reject aithe or family reason valla cancel cheskovalante booking amount refund istara?",
+      "language": "tenglish",
+      "highlight": false
+    },
+    {
+      "id": "seg_07",
+      "speaker": "broker",
+      "speakerLabel": "Broker (Ramesh - Coastal Horizon)",
+      "timestamp": "01:28",
+      "startSeconds": 88,
+      "endSeconds": 108,
+      "text": "100% refundable sir! Loan cancel aithe tension padakandi, 7 days lo full amount meeko account ki back vachestundi. No penalty at all.",
+      "language": "tenglish",
+      "highlight": true,
+      "highlightReason": "Promises 100% penalty-free refund if cancelled or loan rejected"
+    }
+  ]
+}
